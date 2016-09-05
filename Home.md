@@ -11,7 +11,6 @@ Tessy offers the following features out of the box, but you can of course add yo
 * Routing
 * File uploading
 * AJAX request handling
-* Extensibility with custom/3rd-party libraries
 
 ### Getting started
 
