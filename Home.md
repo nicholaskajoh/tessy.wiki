@@ -15,20 +15,9 @@ Tessy offers the following features out of the box, but you can of course add yo
 
 ### Getting started
 
-Unzip Tessy in the root of your project directory. _tessy.php_ is the core of Tessy while _index.php_ is essentially a config file where you initialize your project.
+Clone/download and unzip Tessy into the root of your project directory. _tessy.php_ is the core of Tessy while _index.php_ is essentially a config file where you initialize your project.
 
 Instantiate the Tessy class in index.php: `$t = new Tessy();`.
-
-Here are a bunch of options you can pass your instance as an array:
-
-
-		$options = array(
-			'root' => '', // the root of your project e.g http://example.com
-			'libs_path' => '', // if libraries you're using are not located in the root of your peoject, add a path to them
-			'libs' => [] // an array of file names containing libraries for your project e.g [ 'pagination', 'time', 'pdf' ] without '.php'
-		);
-
-		$t = new Tessy( $options );
 
 ### Connecting to a database
 
@@ -277,12 +266,3 @@ Also
 				});
 			});
 		</script>
-	
-### Extending Tessy
-
-And libraries to Tessy:
-
-    $t = new Tessy( [ 'libs' => [ 'payment' ] ] ); // this assumes the payment library is contained in a file called payment.php and is located in the root of your project.
-If your library is not in the root, you can add its path:
-
-    $t = new Tessy( [ 'libs' => [ 'payment', 'pdf' ], 'libs_path' => 'includes' ] ); // pdf is another library in the same location
